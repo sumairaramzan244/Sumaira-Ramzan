@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en" class="bg-background text-foreground">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sumaira Ramzan | Front-End & Mobile App Developer</title>
+    <meta name="description" content="Professional portfolio of Sumaira Ramzan - Front-End Developer, Mobile App Developer, and Website Developer specializing in React, React Native, and modern web technologies." />
+    <meta name="author" content="Sumaira Ramzan" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-background text-foreground">
+    <!-- Navigation -->
+    <nav id="nav" class="fixed top-0 w-full z-50 transition-all duration-300 bg-background/80 backdrop-blur-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <a href="#home" class="text-xl font-bold">
+            <span class="text-foreground">Sumaira</span>
+            <span class="text-primary">Ramzan</span>
+          </a>
+
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="#home" class="text-muted-foreground hover:text-primary transition-colors duration-200 relative group">Home<span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+            <a href="#about" class="text-muted-foreground hover:text-primary transition-colors duration-200 relative group">About<span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+            <a href="#skills" class="text-muted-foreground hover:text-primary transition-colors duration-200 relative group">Skills<span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+            <a href="#services" class="text-muted-foreground hover:text-primary transition-colors duration-200 relative group">Services<span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+            <a href="#projects" class="text-muted-foreground hover:text-primary transition-colors duration-200 relative group">Projects<span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+            <a href="#contact" class="text-muted-foreground hover:text-primary transition-colors duration-200 relative group">Contact<span class="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span></a>
+            <a href="https://www.linkedin.com/in/sumaira-ramzan/" target="_blank" rel="noopener noreferrer" class="text-muted-foreground hover:text-primary transition-colors">
+              <i data-lucide="linkedin" class="w-5 h-5"></i>
+            </a>
+            <a href="https://github.com/sumairaramzan244" target="_blank" rel="noopener noreferrer" class="text-muted-foreground hover:text-primary transition-colors">
+              <i data-lucide="github" class="w-5 h-5"></i>
+            </a>
+            <button id="themeToggle" class="ml-2 inline-flex items-center justify-center h-9 w-9 rounded-md text-foreground hover:bg-muted">
+              <i data-lucide="sun" class="h-5 w-5 block dark:hidden"></i>
+              <i data-lucide="moon" class="h-5 w-5 hidden dark:block"></i>
+              <span class="sr-only">Toggle theme</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2 md:hidden">
+            <button id="themeToggleMobile" class="inline-flex items-center justify-center h-9 w-9 rounded-md text-foreground hover:bg-muted">
+              <i data-lucide="sun" class="h-5 w-5 block dark:hidden"></i>
+              <i data-lucide="moon" class="h-5 w-5 hidden dark:block"></i>
+            </button>
+            <button id="menuToggle" class="inline-flex items-center justify-center h-9 w-9 rounded-md text-foreground hover:bg-muted">
+              <i data-lucide="menu" class="h-6 w-6"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mobileMenu" class="hidden md:hidden bg-card border-t border-border">
+        <div class="px-2 pt-2 pb-3 space-y-1">
+          <a href="#home" class="block px-3 py-2 text-base font-medium text-muted-foreground hover:text-primary hover:bg-muted rounded-md transition-colors">Home</a>
+          <a href="#about" class="block px-3 py-2 text-base font-medium text-muted-foreground hover:text-primary hover:bg-muted rounded-md transition-colors">About</a>
+          <a href="#skills" class="block px-3 py-2 text-base font-medium text-muted-foreground hover:text-primary hover:bg-muted rounded-md transition-colors">Skills</a>
+          <a href="#services" class="block px-3 py-2 text-base font-medium text-muted-foreground hover:text-primary hover:bg-muted rounded-md transition-colors">Services</a>
+          <a href="#projects" class="block px-3 py-2 text-base font-medium text-muted-foreground hover:text-primary hover:bg-muted rounded-md transition-colors">Projects</a>
+          <a href="#contact" class="block px-3 py-2 text-base font-medium text-muted-foreground hover:text-primary hover:bg-muted rounded-md transition-colors">Contact</a>
+          <div class="flex items-center gap-4 px-3 py-2">
+            <a href="https://www.linkedin.com/in/sumaira-ramzan/" target="_blank" rel="noopener noreferrer" class="text-muted-foreground hover:text-primary transition-colors"><i data-lucide="linkedin" class="h-5 w-5"></i></a>
+            <a href="https://github.com/sumairaramzan244" target="_blank" rel="noopener noreferrer" class="text-muted-foreground hover:text-primary transition-colors"><i data-lucide="github" class="h-5 w-5"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat" style="background-image: url('./assets/hero-background.jpg')">
+        <div class="absolute inset-0 bg-background/80"></div>
+      </div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center mt-16">
+        <div class="animate-fade-in">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
+            <span class="text-foreground">Hello, Myself </span>
+            <span class="gradient-text">Sumaira Ramzan</span>
+          </h1>
+          <h3 class="text-base sm:text-lg lg:text-xl font-semibold mb-6">
+            <span class="text-foreground">And I'm a </span>
+            <span class="inline-block min-w-[220px] font-bold text-primary">
+              <span id="roleText" class="animate-smooth-fade inline-block">Mobile Developer</span>
+            </span>
+          </h3>
+          <p class="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto mb-8">
+            I design and develop responsive mobile and web applications focused on clean code, elegant UI, and seamless user experiences — powered by <span class="font-bold text-amber-700 animate-pulse">React Native</span>, <span class="font-bold text-amber-700 animate-pulse">Firebase</span>, and modern web technologies.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a href="#contact" class="btn btn-primary px-8">Get In Touch</a>
+            <a href="#projects" class="btn btn-outline px-8">View My Work</a>
+          </div>
+        </div>
+        <div class="mt-16 animate-bounce">
+          <a href="#about" class="inline-block"><i data-lucide="arrow-down" class="w-6 h-6 text-primary"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section-padding bg-background">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="text-5xl font-bold mb-4 inline-block">About <span class="text-primary">Me</span></h2>
+          <div class="w-32 h-1 bg-primary mx-auto mb-4"></div>
+          <p class="text-xl text-muted-foreground">Passionate developer crafting beautiful digital experiences</p>
+        </div>
+        <div class="grid md:grid-cols-[400px_1fr] gap-12 items-start">
+          <div class="mx-auto">
+            <div class="w-80 h-80 rounded-full border-4 border-primary overflow-hidden">
+              <img src="./assets/profile-picture.png" alt="Sumaira Ramzan - Web Developer" class="w-full h-full object-cover" />
+            </div>
+          </div>
+          <div class="space-y-6">
+            <p class="text-lg text-foreground leading-relaxed text-justify">I am a dedicated Web and Mobile Application Developer committed to building responsive, accessible, and visually sophisticated digital solutions. Skilled in <span class="font-semibold text-amber-700">HTML5</span>, <span class="font-semibold text-amber-700">CSS3</span>, <span class="font-semibold text-amber-700">Bootstrap</span>, <span class="font-semibold text-amber-700">Tailwind CSS</span>, <span class="font-semibold text-amber-700">JavaScript</span>, <span class="font-semibold text-amber-700">React Native</span>, <span class="font-semibold text-amber-700">Firebase</span>, and <span class="font-semibold text-amber-700">Expo</span>, I develop efficient, scalable, and user-focused applications across both web and mobile platforms.</p>
+            <p class="text-lg text-foreground leading-relaxed text-justify">Driven by precision and creativity, I continuously expand my technical expertise to stay aligned with emerging technologies and best development practices, ensuring every project achieves exceptional performance, usability, and design excellence.</p>
+            <button id="requestCv" class="btn btn-primary mt-4 inline-flex items-center gap-2"><i data-lucide="lock" class="w-5 h-5"></i> Request CV Access</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section-padding bg-muted/30">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-5xl font-bold text-center mb-4">My <span class="text-primary">Skills</span></h2>
+        <p class="text-center text-muted-foreground mb-12">Technologies I work with to bring ideas to life</p>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-card p-8 border border-border rounded-lg">
+            <div class="flex items-center gap-3 mb-6"><span class="text-3xl">💻</span><h3 class="text-2xl font-bold text-primary">Frontend Development</h3></div>
+            <div class="h-1 w-24 bg-primary rounded-full mb-6"></div>
+            <div class="grid grid-cols-3 gap-4" id="frontendSkills"></div>
+          </div>
+          <div class="bg-card p-8 border border-border rounded-lg">
+            <div class="flex items-center gap-3 mb-6"><span class="text-3xl">🛠️</span><h3 class="text-2xl font-bold" style="color:hsl(45 90% 50%)">Other Skills</h3></div>
+            <div class="h-1 w-24 rounded-full mb-6" style="background-color:hsl(45 90% 50%)"></div>
+            <div class="grid grid-cols-3 gap-4" id="otherSkills"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-padding bg-background">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-5xl font-bold text-center mb-12">My <span class="text-primary">Services</span></h2>
+        <div class="grid md:grid-cols-3 gap-8" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section-padding bg-muted/30">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="text-5xl font-bold text-center mb-12">Featured <span class="text-primary">Projects</span></h2>
+        <div class="grid md:grid-cols-3 gap-8 items-stretch" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-padding bg-background">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-12">Get In <span class="text-primary">Touch</span></h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="space-y-6">
+            <h3 class="text-2xl font-semibold mb-6">Let's Connect</h3>
+            <p class="text-muted-foreground mb-8">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to reach out!</p>
+            <div class="space-y-4" id="contactInfo"></div>
+          </div>
+          <div class="bg-card p-8 border border-border rounded-lg">
+            <form id="contactForm" class="space-y-6">
+              <div>
+                <label for="name" class="block text-sm font-medium mb-2">Name</label>
+                <input id="name" type="text" required class="input bg-input border-border" placeholder="Your name" />
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium mb-2">Email</label>
+                <input id="email" type="email" required class="input bg-input border-border" placeholder="your.email@example.com" />
+              </div>
+              <div>
+                <label for="subject" class="block text-sm font-medium mb-2">Subject</label>
+                <input id="subject" type="text" required class="input bg-input border-border" placeholder="e.g., CV Access Request, Project Inquiry" />
+              </div>
+              <div>
+                <label for="message" class="block text-sm font-medium mb-2">Message</label>
+                <textarea id="message" required class="textarea bg-input border-border min-h-[150px]" placeholder="Your message..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-full" id="sendBtn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-card border-t border-border py-8">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex flex-col items-center gap-4">
+          <div class="flex gap-3">
+            <a class="icon-btn" href="https://www.linkedin.com/in/sumaira-ramzan/" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+            <a class="icon-btn" href="https://github.com/sumairaramzan244" target="_blank" rel="noopener noreferrer"><i data-lucide="github" class="w-5 h-5"></i></a>
+          </div>
+          <p class="text-muted-foreground text-center">© <span id="year"></span> <span class="text-primary font-semibold">Sumaira Ramzan</span>. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Enhanced modal (popup) -->
+    <div class="modal-backdrop" data-backdrop hidden></div>
+    <div class="modal bg-card border border-border" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" hidden>
+      <div class="modal-header border-b border-border">
+        <h2 id="modal-title" class="text-lg font-semibold">Request Access</h2>
+        <button class="icon-btn" aria-label="Close" data-close-modal><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div id="modal-desc" class="modal-body text-sm text-muted-foreground">
+        <p>Access is private. Share your email and I’ll get back to you shortly.</p>
+        <label class="field">
+          <span class="block text-foreground text-sm font-medium">Email</span>
+          <input id="modalEmail" type="email" class="input" placeholder="you@example.com" />
+        </label>
+      </div>
+      <div class="modal-footer border-t border-border">
+        <button class="btn btn-outline" data-close-modal>Cancel</button>
+        <button class="btn btn-primary" id="modalPrimary">Request</button>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
